@@ -1,0 +1,60 @@
+{
+  "users": [
+    {
+      "id": "31f8",
+      "name": "Param Panchal",
+      "email": "harshalpanchal4517@gmail.com",
+      "phone": "7862813677",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9OaNxcovhsX0lsR8hiJQMrubBaaoHurE4Xw&s",
+      "status": true
+    },
+    {
+      "id": "31f9",
+      "name": "Tirth Panchal",
+      "email": "Tirthpanchal@gmail.com",
+      "phone": "7862813889",
+      "image": "https://img.freepik.com/free-photo/woman-beach-with-her-baby-enjoying-sunset_52683-144131.jpg?size=626&ext=jpg",
+      "status": true
+    },
+    {
+      "id": "b414",
+      "name": "Shiv",
+      "email": "shivpanchal@gmail.com",
+      "phone": "1234567890",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYAmXoAFMYk60IDrPrwceTv4R3TH6YiVQ22Q&s",
+      "status": true
+    },
+    {
+      "id": "e3c0",
+      "name": "Kushal",
+      "email": "kushalpanchal@gmail.com",
+      "phone": "0987654321",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs18o-KcJBSJ6fLSdenOfI2wjpUWaUv546aQ&s",
+      "status": true
+    },
+    {
+      "id": "8293",
+      "name": "Vansh",
+      "email": "vanshpanchal@gmail.com",
+      "phone": "8978675634",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzRBOdQU4febqgN_RWF_aJrKYm0aMMIVecdA&s",
+      "status": true
+    },
+    {
+      "id": "42f0",
+      "name": "Prince",
+      "email": "princepanchal@gmail.com",
+      "phone": "6756456768",
+      "image": "https://images.pexels.com/photos/34203625/pexels-photo-34203625/free-photo-of-moody-seaside-view-in-kiel-germany.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "status": true
+    },
+    {
+      "id": "25a4",
+      "name": "Jayanti Thakor",
+      "email": "jayantithakor@gmail.com",
+      "phone": "8797657887",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRw0n1WYv1N_IlBf0K6sIwsqE76VhOUvZxuw&s",
+      "status": false
+    }
+  ]
+}
